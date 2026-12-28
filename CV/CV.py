@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent
 EMAIL = 'jonas.rigo@proton.me'
 for face, name in [('Text', 'DMSans_400Regular'), ('Bold', 'DMSans_700Bold'), ('Title', 'Lora_400Regular')]:
     pm.registerFont(TTFont(face, str(ROOT / 'fonts' / (name + '.ttf'))))
-c = Canvas(str(ROOT / 'Jonas_Rigo_Scientific_ML_CV.pdf'), pagesize=A4)
+c = Canvas(str(ROOT / 'Jonas_Rigo_CV.pdf'), pagesize=A4)
 c.setTitle('Jonas B. Rigo | Scientific machine learning and simulation')
 c.setAuthor('Jonas B. Rigo')
 W, H = A4
